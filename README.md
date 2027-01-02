@@ -6,6 +6,6 @@ You buy land, build apartment buildings and parking, set rents, watch your retur
 
 Live at sudosilo.github.io/2026-12-19-green-apartment-complex-simulator/2026-12-19-green-apartment-complex-simulator.html
 
-Latest change. Created Apartment Complex Simulator with land, buildings, parking, rent and a bank. Later the same day the map grew to 1,000 by 1,000 blocks and gained an overview and a Home button.
+Latest change. The bare repo link now opens the app instead of a file listing.
 
 See CHANGELOG.md for the full history.
